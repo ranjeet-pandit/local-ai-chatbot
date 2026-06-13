@@ -1,0 +1,9 @@
+"""
+Application configuration.
+"""
+
+OLLAMA_BASE_URL = "http://localhost:11434"
+
+MODEL_NAME = "qwen3:8b"
+
+REQUEST_TIMEOUT = 120
